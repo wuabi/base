@@ -1,0 +1,105 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#0f172a;
+}
+
+.contenedor{
+    width:1100px;
+    margin:30px auto;
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    color:white;
+}
+
+h1,h2{
+    text-align:center;
+}
+
+.formulario{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+label{
+    color:#cbd5e1;
+}
+
+input,
+select{
+    width:95%;
+    padding:10px;
+    background:#334155;
+    border:none;
+    border-radius:8px;
+    color:white;
+}
+
+button{
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    margin:5px;
+}
+
+#btnGuardar{
+    background:#22c55e;
+    color:white;
+}
+
+#btnLimpiar{
+    background:#64748b;
+    color:white;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th{
+    background:#0ea5e9;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:10px;
+    border-bottom:1px solid #334155;
+    text-align:center;
+}
+
+tr:hover{
+    background:#334155;
+}
+
+.btnEditar{
+    background:#f59e0b;
+}
+
+.btnEliminar{
+    background:#ef4444;
+    color:white;
+}
+
+#buscar{
+    width:100%;
+    padding:10px;
+    margin-top:15px;
+    margin-bottom:15px;
+    background:#334155;
+    border:none;
+    color:white;
+}
+
+.resumen{
+    margin-top:20px;
+    padding:15px;
+    background:#334155;
+    border-radius:10px;
+    text-align:center;
+}

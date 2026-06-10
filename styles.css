@@ -1,0 +1,131 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #11998e, #38ef7d);
+    min-height: 100vh;
+}
+
+.contenedor{
+    width: 1100px;
+    margin: 30px auto;
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.2);
+}
+
+h1{
+    text-align: center;
+    color: #11998e;
+    margin-bottom: 25px;
+}
+
+h2{
+    text-align: center;
+    color: #333;
+}
+
+.formulario{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 15px;
+}
+
+label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #444;
+}
+
+input,
+select{
+    width: 95%;
+    padding: 10px;
+    border: 2px solid #dcdcdc;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus{
+    outline: none;
+    border-color: #11998e;
+}
+
+.botones{
+    text-align: center;
+    margin-top: 20px;
+}
+
+button{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    margin: 5px;
+    transition: .3s;
+}
+
+button:hover{
+    transform: scale(1.05);
+}
+
+#btnGuardar{
+    background: #11998e;
+    color: white;
+}
+
+#btnLimpiar{
+    background: #6c757d;
+    color: white;
+}
+
+#buscar{
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th{
+    background: #11998e;
+    color: white;
+    padding: 12px;
+}
+
+td{
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover{
+    background: #f5f5f5;
+}
+
+.btnEditar{
+    background: #ffc107;
+}
+
+.btnEliminar{
+    background: #dc3545;
+    color: white;
+}
+
+.resumen{
+    margin-top: 20px;
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.oculto{
+    display: none !important;
+}
